@@ -3,7 +3,7 @@
 ## Feature
 Dashboard UI - Phase 3 (`context/features/dashboard-phase-3-spec.md`) - branch `feature/dashboard-phase-3`, started from `main` (`071934b`)
 ## Status
-In Progress
+Completed - merged into `main` (`a1e17b6`)
 ## Goals
 - Main area to the right of the sidebar (`/dashboard` page content)
 - 4 stat cards at the top: number of items, collections, favorite items and favorite collections (not in the screenshot)
@@ -29,6 +29,7 @@ In Progress
 - ShadCN UI initialized (`radix-nova`, Lucide icons, Geist); components so far: `avatar`, `badge`, `button`, `card`, `input`, `separator`, `sheet`, `sidebar`, `skeleton`, `tooltip`
 - Dashboard Phase 1 (merged into `main` via `1834aa1`): `/dashboard` route, `TopBar` (brand icon + name, search input, New Item button - display only), Sidebar/Main placeholders
 - Dashboard Phase 2 (merged into `main` via `d41f7c5`): collapsible sidebar with item types, favorite and recent collections, user area; drawer below 768px
+- Dashboard Phase 3 (merged into `main` via `a1e17b6`): dashboard main area - 4 stat cards, recent collections, pinned items, 10 recent items (from the mock data)
 - No database, auth, API routes or tests yet
 ## History
 <!-- Keep this updated. Earliest to latest -->
@@ -40,4 +41,4 @@ In Progress
 - Dashboard Phase 2: started on `feature/dashboard-phase-2`; plan documented
 - Dashboard Phase 2: implemented collapsible sidebar (item types, favorite and recent collections, user avatar area), drawer icon in the top bar, drawer below 768px (phones); merged into `main` (`d41f7c5`)
 - Dashboard Phase 3: started on `feature/dashboard-phase-3`; plan documented
-- Dashboard Phase 3: implemented the dashboard main area (4 stat cards, recent collections, pinned items, 10 recent items) on `feature/dashboard-phase-3`
+- Dashboard Phase 3: implemented the dashboard main area (4 stat cards, recent collections, pinned items, 10 recent items) on `feature/dashboard-phase-3`; merged into `main` (`a1e17b6`)
