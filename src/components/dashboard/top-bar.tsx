@@ -3,11 +3,14 @@ import { Plus, Search, SquareTerminal } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { SidebarTrigger } from "@/components/ui/sidebar";
 
 export function TopBar() {
   return (
     <header className="sticky top-0 z-10 flex h-14 shrink-0 items-center gap-3 border-b border-border bg-background/80 px-4 backdrop-blur-md">
-      <div className="flex items-center sm:flex-1">
+      <div className="flex items-center gap-1 sm:flex-1 sm:gap-2">
+        {/* Drawer icon: collapses the sidebar on desktop, opens the drawer on mobile */}
+        <SidebarTrigger className="size-11 sm:size-9" />
         <Link
           href="/dashboard"
           aria-label="DevStash dashboard"
