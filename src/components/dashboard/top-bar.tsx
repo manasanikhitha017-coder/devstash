@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Plus, Search } from "lucide-react";
+import { Plus, Search, SquareTerminal } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -10,9 +10,14 @@ export function TopBar() {
       <div className="flex items-center sm:flex-1">
         <Link
           href="/dashboard"
-          className="shrink-0 text-base font-semibold tracking-tight text-foreground"
+          aria-label="DevStash dashboard"
+          className="flex shrink-0 items-center gap-2 text-base font-semibold tracking-tight text-foreground"
         >
-          DevStash
+          <span className="flex size-7 shrink-0 items-center justify-center rounded-lg bg-primary text-primary-foreground">
+            <SquareTerminal className="size-4" aria-hidden="true" />
+          </span>
+          {/* Icon-only below sm so the search field keeps usable width on phones */}
+          <span className="hidden sm:inline">DevStash</span>
         </Link>
       </div>
 
