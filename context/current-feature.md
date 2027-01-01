@@ -30,7 +30,7 @@ In Progress
 - Added the `input` component with `npx shadcn@latest add input -y` (`src/components/ui/input.tsx`)
 - `src/app/dashboard/layout.tsx`: `TopBar` on top, an `aside` placeholder with an `h2` "Sidebar" (256px, `bg-sidebar`), and a `main` area that renders the page
 - `src/app/dashboard/page.tsx`: an `h2` "Main" placeholder
-- `src/components/dashboard/top-bar.tsx`: sticky header with a "Search items..." input (Search icon) in the middle and a "New Item" button (Plus icon) on the right - both display only, no handlers yet
+- `src/components/dashboard/top-bar.tsx`: sticky header with the "DevStash" brand link (to `/dashboard`) on the left, a "Search items..." input (Search icon) in the middle and a "New Item" button (Plus icon) on the right - search and button are display only, no handlers yet
 - Dark mode by default: `dark` class on `<html>` in `src/app/layout.tsx` plus `viewport.colorScheme = "dark"`, so the ShadCN dark tokens apply and native controls/scrollbars are dark. Metadata title is now "DevStash" (was "Create Next App")
 - Top bar controls are 44px tall below the `sm` breakpoint (36px from `sm` up) for touch targets
 - All phase 1 spec items are implemented; status stays In Progress until the work is reviewed
