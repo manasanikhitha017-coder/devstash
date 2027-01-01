@@ -1,8 +1,7 @@
 import * as React from "react"
 
-// Below the lg breakpoint (1024px) the sidebar is a drawer, per the responsive table in
-// context/project-overview.md (tablet and mobile both use the drawer).
-const MOBILE_BREAKPOINT = 1024
+// Below md (768px) the sidebar becomes a drawer; from 768px up it is the inline sidebar.
+const MOBILE_BREAKPOINT = 768
 
 // shadcn's stock hook sets state inside an effect, which the react-hooks lint
 // rule rejects; useSyncExternalStore subscribes to the same media query cleanly.

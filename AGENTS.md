@@ -69,7 +69,7 @@ Before the final response, run one reporting pass. If candidates remain, run `np
 
 - ShadCN: style `radix-nova`, `components.json` aliases `@/components`, `@/lib/utils` (`cn` re-exported from the `cn` package), `@/hooks`. Add components only when needed with `npx --yes shadcn@latest add <name> -y`; theme tokens live in `src/app/globals.css` (Tailwind v4, no JS config file).
 
-- Sidebar responsive rule (from `context/project-overview.md`): inline collapsible sidebar at `lg` (1024px) and up, left Sheet drawer below 1024px. Generated `src/components/ui/sidebar.tsx` uses `lg:` (local edit from stock `md:`) and `src/hooks/use-mobile.ts` has `MOBILE_BREAKPOINT = 1024`; keep the two in sync. `use-mobile.ts` also uses `useSyncExternalStore` (stock setState-in-effect fails the lint rule).
+- Sidebar responsive rule (user decision, overrides the tablet row in `context/project-overview.md`): inline collapsible sidebar from 768px (`md`) up, left Sheet drawer only below 768px (phones). That is shadcn's stock breakpoint: `md:`/`md:flex` in `src/components/ui/sidebar.tsx` and `MOBILE_BREAKPOINT = 768` in `src/hooks/use-mobile.ts`; keep the two in sync. `use-mobile.ts` uses `useSyncExternalStore` (stock setState-in-effect fails the lint rule). The sidebar starts expanded on every load; the `sidebar_state` cookie is written on toggle but never read, so a collapsed sidebar does not persist.
 
 - Dark mode is the only mode for now: `dark` class on `<html>` in `src/app/layout.tsx` plus `viewport.colorScheme = "dark"`.
 
