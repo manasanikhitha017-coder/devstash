@@ -42,4 +42,4 @@ In Progress
 - Dashboard Phase 1: added the `/dashboard` route and layout (top bar with search and New Item button, Sidebar/Main placeholders), dark mode on by default
 - Dashboard Phase 1: added the "DevStash" brand name and terminal icon to the top bar; merged into `main` (`1834aa1`)
 - Dashboard Phase 2: started on `feature/dashboard-phase-2`; plan documented
-- Dashboard Phase 2: implemented collapsible sidebar (item types, favorite and recent collections, user avatar area), drawer icon in the top bar, drawer below 768px (phones)
+- Dashboard Phase 2: implemented collapsible sidebar (item types, favorite and recent collections, user avatar area), drawer icon in the top bar, drawer below 768px (phones); merged into `main` (`d41f7c5`)
